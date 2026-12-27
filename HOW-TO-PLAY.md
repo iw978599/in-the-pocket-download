@@ -103,7 +103,7 @@ played while you were there. A jam that is never saved is gone when you leave it
 
 ## For your eyes
 
-The menu has switches for this computer only, under *On the screen*: less haze, no flashing, a still camera, and plain light for a computer that
+The menu has switches for this computer only, under *On the screen*: less haze, no flashing, a still camera (which also stills the swinging lights and things that sway), and plain light for a computer that
 finds the rooms hard work.
 
 ## Worth knowing
