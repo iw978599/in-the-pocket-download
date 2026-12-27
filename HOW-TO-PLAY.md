@@ -140,8 +140,8 @@ The sound stays with the instrument, whoever plays it, until the night ends. It 
 - Whatever you play is moved to the beat and goes round until you clear it. You start with one bar and a few keys.
 - Hold it together and the loop grows to two bars and then four, and more keys open.
 - If it goes hazy, nothing is lost. Follow the drums and bass, and leave some room.
-- What you call for is on the left of the screen while it can be had. Half of you calling makes it happen on the next bar
-  line; a starting groove needs more than half. Press again to take it back. The music never stops for any of it.
+- What you call for is on the left of the screen while it can be had. Half of you calling makes it happen when the loop
+  comes to its end; a starting groove needs more than half. Press again to take it back. The music never stops for any of it.
 - When a groove has not changed for a long time it loses its shine: time for a breakdown.
 - Sometimes the crowd asks for something. Give it to them and they love it. Ignore it and nothing is lost.
 - At the end of a night everyone gets a highlight, and another night begins.
