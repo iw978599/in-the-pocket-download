@@ -1,9 +1,9 @@
 # In the Pocket
 
 Up to four people make music up together, live: drums, bass, chords and lead. Whatever you play is moved to the beat, kept in key and
-goes round until you clear it. Play over a network, or up to four at one computer with a controller each, or alone with the house band, then watch the jam back.
+goes round until you clear it. Make how you look, then play over a network, or up to four at one computer with a controller each, or alone with the house band, then watch the jam back.
 
-**[Download the game for Windows](https://github.com/iw978599/in-the-pocket-download/releases/latest/download/InThePocket.zip)** (536 MB)
+**[Download the game for Windows](https://github.com/iw978599/in-the-pocket-download/releases/latest/download/InThePocket.zip)** (576 MB)
 
 1. Unzip it into a folder of its own and open `InThePocket.exe`. Windows may say it does not know the program, because it is not signed:
    choose More info, then Run anyway.

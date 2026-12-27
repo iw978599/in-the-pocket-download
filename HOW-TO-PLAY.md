@@ -18,6 +18,18 @@ Headphones and speakers play a little late, wireless ones by a lot, and then you
 change headphones. If it is still a little off, *I have to play early* and *I have to play late*, under Sound, move it a hundredth of a second at a time.
 Under Sound you can also choose where the sound comes out.
 
+## How you look
+
+Open the menu and choose **Choose how you look**. You stand beside the menu, and everything you change is on you at once: build, height, skin, face,
+make-up, beard, glasses, hair, something on your head, twelve kinds of clothes, and a colour for each part. *Surprise me* makes somebody by chance.
+The first time you let friends join, or join one, it opens by itself first.
+
+- **Controller:** up and down choose a line, left and right change it, the right stick turns you round. B or Circle is done.
+- **Mouse:** click the colours and the arrows, and drag yourself round.
+
+Everybody in the jam sees you as you made yourself, in every venue, and so does the replay. You can change it during the jam. It is remembered on this
+computer, for each of you if several play at one. The house band dress as the venue does.
+
 ## Together
 
 **One of you is the host.**
@@ -38,7 +50,7 @@ The host chooses the venue from the menu, at any time; it begins a new night for
 ### At one computer
 
 Up to four can play on one screen, each with a controller. Pick up another controller and press any button: you have an instrument. Everybody
-has a small panel of their own at the bottom, and can shape their own sound. Whoever opens the menu with a second controller gets a short one, with their name and
+has a small panel of their own at the bottom, and can shape their own sound. Whoever opens the menu with a second controller gets a short one, with their name, how they look and
 *Stop playing*. If a controller goes flat, pick up another and carry on.
 
 - One of you can use the keyboard: in the first player's menu, under *At this computer*, choose *The keyboard is somebody else*.
@@ -112,6 +124,9 @@ push. Your other thumb goes on playing, and everyone hears it.
 - **Right, loudness and space:** louder or quieter, more or less echo, more or less room, grittier or cleaner.
 - The middle is the venue's own sound, and a turn stops there for a moment as it goes by.
 - Press the stick again to close the wheel. **Hold it** to put everything on that wheel back.
+
+With a mouse: Q or E opens a wheel, or click *tone* or *volume and echo* at the bottom of the screen. Then drag on the wheel, as far out as you want it;
+or click a word for a little more of it, or roll the mouse wheel over it for less than that. Click the middle to put everything back, and anywhere else to close it.
 
 The sound stays with the instrument, whoever plays it, until the night ends. It is kept in what you save.
 
