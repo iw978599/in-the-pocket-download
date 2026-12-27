@@ -81,8 +81,27 @@ one of them has and it is yours, with the part they were playing. The same butto
 | ... and B or Circle | 0 | Call the last note, which ends the night |
 | ... and down | G | Bring in the house band, or send it home |
 | ... and left, up or right | 5 6 7 | Vote for a starting groove, before you have found your own |
+| ... and LB or RB, or L1 or R1 | C V | Another sound for your instrument |
 | Menu or Options | Esc or Tab | Menu |
 | | H | Hide or show the crowd and the score, for everyone (host) |
+
+## Choosing your sound
+
+Your panel says which sound your instrument has. Hold RT or R2 and press LB or RB (L1 or R1) for the one before or the next, or C and V on a
+keyboard. A list shows where you are in it, and you hear the sound at once, on what you have already played, so it can be done in the middle of
+a jam. There are 36 for bass, chords and lead, in kinds such as pads and plucks, and eight drum kits; the first in the list is always the venue's own.
+
+## A MIDI keyboard or drum pads
+
+Plug it in, before or during the jam. It plays the instrument you are at, and nothing has to be set:
+
+- **Drums:** pads and keys play the drum they usually do (C2 is the kick, D2 the snare).
+- **Bass, chords, lead:** every key plays the nearest of your eight notes. Chords answer to the note they are named after, from middle C.
+- **Knobs** with the usual numbers turn the sound: 74 is brightness, 71 bite, 72 length, 73 the start, 7 loudness, 93 echo, 91 room and the wheel (1) grit.
+- How hard you hit is how loud it is. The hold pedal works.
+
+To change any of it, open the menu and choose *Choose what its pads, keys and knobs do*. Pick an instrument, pick a button, then hit the pad you
+want for it; or set all eight, one after another. Undo, clear, next instrument and another sound can have a pad too. It is remembered at this computer.
 
 ## Shaping your sound
 
@@ -105,9 +124,28 @@ The sound stays with the instrument, whoever plays it, until the night ends. It 
 - Sometimes the crowd asks for something. Give it to them and they love it. Ignore it and nothing is lost.
 - At the end of a night everyone gets a highlight, and another night begins.
 
+## The room, and the camera
+
+The better it goes, the harder the room dances, and people come in among the band. When somebody brings the groove back after a breakdown, comes
+in after a long rest, or plays something quick and right, the crowd turns to them and the camera goes to them for a few seconds. You can go on playing: your
+loop and your buttons stay where they are. *Action camera*, in the menu under *On the screen*, switches the camera's part of it off.
+
+## Watching it back
+
+Open the menu, and under *What you played* choose **Watch it back**. The whole jam so far is played again from the start as if it were on television,
+with a camera that cuts on the beat, goes to whoever is doing something, and says who they are. The night before can be watched too.
+
+| Controller | Keyboard | |
+|---|---|---|
+| A or Cross | Space | Pause, and go on |
+| LB and RB, or L1 and R1 | Left and Right | Back four bars, on eight |
+| B or Circle | Esc | Back to the jam |
+
+Only this computer sees it. The jam goes on without you meanwhile, and your loop with it.
+
 ## Keeping it
 
-Open the menu. Under *What you have played* are two buttons, and two more for the night before if one has ended:
+Open the menu. Under *What you played* are two more buttons, and two more for the night before if one has ended:
 
 - **Save it for Discobot** writes a project file. In Discobot, open the Project menu, choose *Import Project*, and pick the file. Each
   different part of the jam is a scene, in order in the song; bass, chords and lead are Synths 1 to 3. Its instruments are Discobot's,
@@ -119,7 +157,7 @@ played while you were there. A jam that is never saved is gone when you leave it
 
 ## For your eyes
 
-The menu has switches for this computer only, under *On the screen*: less haze, no flashing, a still camera (which also stills the swinging lights and things that sway), and plain light for a computer that
+The menu has switches for this computer only, under *On the screen*: less haze, no flashing, no action camera, a still camera (which also holds every shot of the replay still, and stills the swinging lights and things that sway), and plain light for a computer that
 finds the rooms hard work.
 
 ## Worth knowing
