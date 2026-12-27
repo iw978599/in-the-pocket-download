@@ -1,0 +1,112 @@
+# Playing with friends
+
+Windows 10 or 11, and a controller: the kind with A B X Y or the kind with a cross and a circle, by cable or without. Plug it in and
+play; nothing else is needed. A keyboard does everything too. **Everyone needs the same build of the game.** Headphones help: a wireless pair adds a delay
+that wired ones do not.
+
+## Start
+
+1. Unzip `InThePocket.zip` into a folder of its own and open `InThePocket.exe`. Windows may say it does not know the program, because
+   it is not signed: More info, then Run anyway.
+2. You are already playing, alone, on the drums. Close the menu with B or Circle (Esc on a keyboard) and press
+   any of the four buttons.
+
+## Together
+
+**One of you is the host.**
+1. Give your name, and choose *Let friends join me*. When Windows asks about the network, allow it for private networks.
+2. That is all, if you are on one network. If not, open the menu: it shows your address, such as 192.168.0.10. Tell it to the others.
+
+**Everyone else:** open the menu. A jam on your network shows itself within a few seconds as *Join*, with the host's name. If it does not,
+give the host's address and choose *Join*.
+
+To write a name or an address with a controller, choose it, then up and down change the letter and right goes on to the next.
+
+In different homes, the host's router must pass on **UDP port 7777** to the host's computer, and the others type the host's public
+address. Or put everyone on one private network with a program made for it.
+
+The host chooses the venue from the menu, at any time; it begins a new night for everyone.
+
+## The venues
+
+| Venue | Music | What its crowd likes |
+|---|---|---|
+| Basement club | House | Builds and drops |
+| Warehouse | Techno | One thing changed, then left alone |
+| Drone cave | Drone | Stillness |
+| Orbital station | Space ambient | Stillness, and room for the echo |
+| Roller rink | Disco and funk | Parts in each other's gaps |
+| Rooftop at dusk | Lo-fi hip hop | Lazy and warm; a little late is right |
+| Beach sound system | Dub and reggae | Somebody dropping out, and coming back |
+| Neon arcade | Synthwave | A tune |
+| Abandoned rail yard | Drum and bass | Drops, and room left round fast drums |
+| Forest festival | Psychedelic trance | A climb that takes its time |
+
+## Playing
+
+| Controller | Keyboard | |
+|---|---|---|
+| The four buttons and the four directions | A S D F J K L ; | Your notes. Hold one for a long note (not drums) |
+| LT or L2 | Z or Backspace | Take back your last note. **Keep holding to clear your loop** |
+| View or Create | X or Delete | Clear your loop at once |
+| LB and RB, or L1 and R1 | 1 2 3 4 | Change instrument, to any that is free. What you played goes on playing |
+| Press the left stick (L3) | Q | The tone wheel |
+| Press the right stick (R3) | E | The wheel of loudness and space |
+| Hold RT or R2, and A or Cross | B | Call a breakdown: back to one bar, and build again |
+| ... and X or Square | N | Bring back the groove from before |
+| ... and Y or Triangle | M | Go on to the venue your playing leans to |
+| ... and B or Circle | 0 | Call the last note, which ends the night |
+| ... and left, up or right | 5 6 7 | Vote for a starting groove, before you have found your own |
+| Menu or Options | Esc or Tab | Menu |
+| | H | Hide or show the crowd and the score, for everyone (host) |
+
+## Shaping your sound
+
+Press a stick to open its wheel. Point the same stick at what you want and hold it there: the sound goes that way, faster the further you
+push. Your other thumb goes on playing, and everyone hears it.
+
+- **Left, tone:** brighter or darker, more bite or smoother, longer or shorter, a softer or a sharper start. For drums the last is lower or higher.
+- **Right, loudness and space:** louder or quieter, more or less echo, more or less room, grittier or cleaner.
+- The middle is the venue's own sound, and a turn stops there for a moment as it goes by.
+- Press the stick again to close the wheel. **Hold it** to put everything on that wheel back.
+
+The sound stays with the instrument, whoever plays it, until the night ends. It is kept in what you save.
+
+- Whatever you play is moved to the beat and goes round until you clear it. You start with one bar and a few keys.
+- Hold it together and the loop grows to two bars and then four, and more keys open.
+- If it goes hazy, nothing is lost. Follow the drums and bass, and leave some room.
+- What you call for is on the left of the screen while it can be had. Half of you calling makes it happen on the next bar
+  line; a starting groove needs more than half. Press again to take it back. The music never stops for any of it.
+- When a groove has not changed for a long time it loses its shine: time for a breakdown.
+- Sometimes the crowd asks for something. Give it to them and they love it. Ignore it and nothing is lost.
+- At the end of a night everyone gets a highlight, and another night begins.
+
+## Keeping it
+
+Open the menu. Under *What you have played* are two buttons, and two more for the night before if one has ended:
+
+- **Save it for Discobot** writes a project file. In Discobot, open the Project menu, choose *Import Project*, and pick the file. Each
+  different part of the jam is a scene, in order in the song; bass, chords and lead are Synths 1 to 3. Its instruments are Discobot's,
+  set as near to the venue's as they go, so it will not sound the same. A long, restless night is brought down to 64 scenes.
+- **Save a recording** makes a WAV of the game's own sound, without the haze. An hour is about 700 MB.
+
+Both go in a folder called *In the Pocket* in your Documents. Everyone can save, not only the host; you get what was
+played while you were there. A jam that is never saved is gone when you leave it.
+
+## For your eyes
+
+The menu has three switches for this computer only: *Thin the haze*, *No flashing* and *Keep the camera still*.
+
+## Worth knowing
+
+- The others hear a note of yours on its step if it reaches them in time, and otherwise from the next time round.
+
+## If something is wrong
+
+- **Your notes land a step late or early.** Keep playing on the beat for a dozen presses: the game learns how late your sound
+  and keyboard are.
+- **Join does nothing.** Check the address, that the host chose *Let friends join me*, and that Windows let the game through on
+  the host's computer.
+- **Your controller does two things at once, or the menu opens by itself.** Another program, such as a game launcher, is turning its buttons
+  into keys. Close it, or switch that off for this game.
+- **The room is too much for a computer.** Alt+Enter changes between a window and the whole screen; a small window is quicker.
