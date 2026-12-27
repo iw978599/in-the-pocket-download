@@ -11,19 +11,27 @@ that wired ones do not.
 2. You are already playing, alone, on the drums. Close the menu with B or Circle (Esc on a keyboard) and press
    any of the four buttons.
 
+## Line up your timing, once
+
+Headphones and speakers play a little late, wireless ones by a lot, and then you have to press early to be on the beat. Open the menu and choose
+**Line up my timing**, at the top. Tap any note button along with the click, by ear, about eight times. The game remembers it. Do it again if you
+change headphones. If it is still a little off, *I have to play early* and *I have to play late*, under Sound, move it a hundredth of a second at a time.
+Under Sound you can also choose where the sound comes out.
+
 ## Together
 
 **One of you is the host.**
 1. Give your name, and choose *Let friends join me*. When Windows asks about the network, allow it for private networks.
-2. That is all, if you are on one network. If not, open the menu: it shows your address, such as 192.168.0.10. Tell it to the others.
+2. If your copy can use codes, the menu shows one, six letters and numbers long. Send it to your friends, wherever they are. That is all.
+   If it shows none, your copy was built without them, and it works for people in the same home: they see your jam by themselves.
 
-**Everyone else:** open the menu. A jam on your network shows itself within a few seconds as *Join*, with the host's name. If it does not,
-give the host's address and choose *Join*.
+**Everyone else:** open the menu. A jam on your network shows itself within a few seconds as *Join*, with the host's name. If you were sent a
+code, type it and choose *Join*. In a copy without codes, type the address the host's menu shows; it works only on the same network.
 
-To write a name or an address with a controller, choose it, then up and down change the letter and right goes on to the next.
+To write a name or a code with a controller, choose it, then up and down change the letter and right goes on to the next.
 
-In different homes, the host's router must pass on **UDP port 7777** to the host's computer, and the others type the host's public
-address. Or put everyone on one private network with a program made for it.
+Without codes, different homes are harder: the host's router must pass on **UDP port 7777** to the host's computer, and the others type the host's
+public address. Or put everyone on one private network with a program made for it.
 
 The host chooses the venue from the menu, at any time; it begins a new night for everyone.
 
@@ -95,7 +103,8 @@ played while you were there. A jam that is never saved is gone when you leave it
 
 ## For your eyes
 
-The menu has three switches for this computer only: *Thin the haze*, *No flashing* and *Keep the camera still*.
+The menu has switches for this computer only, under *On the screen*: less haze, no flashing, a still camera, and plain light for a computer that
+finds the rooms hard work.
 
 ## Worth knowing
 
@@ -103,10 +112,10 @@ The menu has three switches for this computer only: *Thin the haze*, *No flashin
 
 ## If something is wrong
 
-- **Your notes land a step late or early.** Keep playing on the beat for a dozen presses: the game learns how late your sound
-  and keyboard are.
-- **Join does nothing.** Check the address, that the host chose *Let friends join me*, and that Windows let the game through on
+- **Your notes land a step late or early.** Open the menu and choose *Line up my timing*.
+- **Join does nothing.** Check the code or the address, that the host chose *Let friends join me*, and that Windows let the game through on
   the host's computer.
 - **Your controller does two things at once, or the menu opens by itself.** Another program, such as a game launcher, is turning its buttons
   into keys. Close it, or switch that off for this game.
-- **The room is too much for a computer.** Alt+Enter changes between a window and the whole screen; a small window is quicker.
+- **The room is too much for a computer.** Switch on *Plain light, faster* in the menu. Alt+Enter changes between a window and the whole
+  screen; a small window is quicker too.
