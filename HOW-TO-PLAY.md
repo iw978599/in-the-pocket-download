@@ -35,6 +35,21 @@ public address. Or put everyone on one private network with a program made for i
 
 The host chooses the venue from the menu, at any time; it begins a new night for everyone.
 
+### At one computer
+
+Up to four can play on one screen, each with a controller. Pick up another controller and press any button: you have an instrument. Everybody
+has a small panel of their own at the bottom, and can shape their own sound. Whoever opens the menu with a second controller gets a short one, with their name and
+*Stop playing*. If a controller goes flat, pick up another and carry on.
+
+- One of you can use the keyboard: in the first player's menu, under *At this computer*, choose *The keyboard is somebody else*.
+- Two at one computer can join a friend at another, as long as there is room for both. There they come and go together.
+
+### The house band
+
+Alone, or two of you? Hold RT or R2 and press down (G on a keyboard), or choose *House band* in the menu. Musicians of the club's own sit in at
+whatever nobody is playing. They wait until you have played something, come in one at a time, and change a little as they go. Change to an instrument
+one of them has and it is yours, with the part they were playing. The same button sends them home.
+
 ## The venues
 
 | Venue | Music | What its crowd likes |
@@ -64,6 +79,7 @@ The host chooses the venue from the menu, at any time; it begins a new night for
 | ... and X or Square | N | Bring back the groove from before |
 | ... and Y or Triangle | M | Go on to the venue your playing leans to |
 | ... and B or Circle | 0 | Call the last note, which ends the night |
+| ... and down | G | Bring in the house band, or send it home |
 | ... and left, up or right | 5 6 7 | Vote for a starting groove, before you have found your own |
 | Menu or Options | Esc or Tab | Menu |
 | | H | Hide or show the crowd and the score, for everyone (host) |

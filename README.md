@@ -1,7 +1,7 @@
 # In the Pocket
 
 Up to four people make music up together, live: drums, bass, chords and lead. Whatever you play is moved to the beat, kept in key and
-goes round until you clear it.
+goes round until you clear it. Play over a network, or up to four at one computer with a controller each, or alone with the house band.
 
 **[Download the game for Windows](https://github.com/iw978599/in-the-pocket-download/releases/latest/download/InThePocket.zip)** (536 MB)
 
