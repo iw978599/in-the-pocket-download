@@ -8,14 +8,21 @@ that wired ones do not.
 
 1. Unzip `InThePocket.zip` into a folder of its own and open `InThePocket.exe`. Windows may say it does not know the program, because
    it is not signed: More info, then Run anyway.
-2. You are already playing, alone, on the drums. Close the menu with B or Circle (Esc on a keyboard) and press
-   any of the four buttons.
+2. Any button goes on from the title to the main menu. Move about it with the directions or the left stick, and choose with A or Cross.
+3. **Play** begins at once: you are at an instrument, and any of the four buttons sounds. The menu button (Esc on a keyboard) opens the menu again
+   while you play, with everything on one page.
 
 ## Line up your timing, once
 
-Headphones and speakers play a little late, wireless ones by a lot, and then you have to press early to be on the beat. Open the menu and choose
-**Line up my timing**, at the top. Tap any note button along with the click, by ear, about eight times. The game remembers it. Do it again if you
-change headphones. If it is still a little off, *I have to play early* and *I have to play late*, under Sound, move it a hundredth of a second at a time.
+Headphones and speakers play a little late, wireless ones by a lot, and then you have to press early to be on the beat, and what you see is ahead of
+what you hear. Choose **Line up my timing** in the menu. It has two steps:
+
+1. **By ear.** Tap any note button along with the click, about eight times.
+2. **By eye.** A ball bounces on a line. If it lands after the click, press left; if it lands before it, press right; when it lands with the click,
+   press A or Cross.
+
+The game remembers both. **If you did this in version 0.4 or before, do it again:** those versions could measure it wrong, and what they saved is not used.
+Do it again too if you change headphones. *The picture is not with the sound*, under Sound, goes straight to the second step. If it is still a little off, *I have to play early* and *I have to play late*, under Sound, move it a hundredth of a second at a time.
 Under Sound you can also choose where the sound comes out.
 
 ## How you look
@@ -87,7 +94,7 @@ one of them has and it is yours, with the part they were playing. The same butto
 | LB and RB, or L1 and R1 | 1 2 3 4 | Change instrument, to any that is free. What you played goes on playing |
 | Press the left stick (L3) | Q | The tone wheel |
 | Press the right stick (R3) | E | The wheel of loudness and space |
-| Hold RT or R2, and A or Cross | B | Call a breakdown: back to one bar, and build again |
+| Hold RT or R2, and A or Cross | B | Call a breakdown: back to one bar, and build again. It begins when the loop you are hearing has come to its end |
 | ... and X or Square | N | Bring back the groove from before |
 | ... and Y or Triangle | M | Go on to the venue your playing leans to |
 | ... and B or Circle | 0 | Call the last note, which ends the night |
@@ -182,6 +189,7 @@ finds the rooms hard work.
 ## If something is wrong
 
 - **Your notes land a step late or early.** Open the menu and choose *Line up my timing*.
+- **The notes on the screen are not with what you hear.** Open the menu and choose *The picture is not with the sound*, under Sound.
 - **Join does nothing.** Check the code or the address, that the host chose *Let friends join me*, and that Windows let the game through on
   the host's computer.
 - **Your controller does two things at once, or the menu opens by itself.** Another program, such as a game launcher, is turning its buttons
